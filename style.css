@@ -50,6 +50,8 @@
     margin: 0;
     min-height: 100vh;
     background: var(--bg);
+    background-image:https://wallpapercave.com/wp/wp1816842.jpg;
+    
     font-family: 'Courier New', monospace;
     color: var(--text-main);
     display: flex;
